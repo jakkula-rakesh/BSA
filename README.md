@@ -1,0 +1,1 @@
+Bank Statement Aggregator is a secure application that collects, processes, and consolidates bank statements from multiple sources, enabling unified financial insights, transaction analysis, and easy report generation
